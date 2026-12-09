@@ -17,3 +17,7 @@ Digispark.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/zoom-gx1on-sync-pulse-mod/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
